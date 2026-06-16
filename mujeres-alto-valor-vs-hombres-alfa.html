@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Las mujeres de alto valor vs los hombres alfa: ¿quién tiene la razón? · Tomás Angulo</title>
+  <meta name="description" content="Dos tendencias que están redefiniendo cómo nos relacionamos. Un psicólogo clínico analiza lo que hay detrás del ruido."/>
+  <meta property="og:title" content="Las mujeres de alto valor vs los hombres alfa: ¿quién tiene la razón? · Tomás Angulo"/>
+  <meta property="og:description" content="Dos tendencias que están redefiniendo cómo nos relacionamos. Un psicólogo clínico analiza lo que hay detrás del ruido."/>
+  <meta property="og:type" content="article"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300;400;500;600&display=swap">
+  <style>
+:root{
+  --night:#0B0B0B;--jet:#333533;--egg:#F2ECDD;
+  --blue:#66B9D3;--blue2:#4A9DB5;
+  --card:#1A1A18;--bg2:#111110;
+  --ink-s:rgba(242,236,221,.7);--ink-m:rgba(242,236,221,.45);
+  --line:rgba(242,236,221,.1);
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Inter',system-ui,sans-serif;
+  --ease:cubic-bezier(.16,1,.3,1);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--night);color:var(--egg);-webkit-font-smoothing:antialiased;line-height:1.7;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+::selection{background:var(--blue);color:var(--night)}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:900;padding:1rem clamp(1rem,5vw,2.5rem);display:flex;align-items:center;justify-content:space-between;background:rgba(11,11,11,.95);backdrop-filter:blur(18px);box-shadow:0 1px 0 var(--line)}
+.nav-brand{display:flex;align-items:center;gap:.75rem}
+.nav-logo{width:38px;height:38px;border-radius:50%;background:var(--blue);color:var(--night);font-family:var(--serif);font-weight:700;font-size:.9rem;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.nav-name{font-family:var(--serif);font-size:1rem}
+.nav-links{display:flex;align-items:center;gap:1.5rem}
+.nav-link{font-size:.875rem;color:rgba(242,236,221,.6);transition:color .2s;background:none;border:none;cursor:pointer;font-family:inherit;padding:0}
+.nav-link:hover{color:var(--egg)}
+.nav-cta{background:var(--blue);color:var(--night)!important;font-weight:700;padding:.5rem 1.25rem;border-radius:100px;font-size:.875rem}
+
+/* ARTICLE */
+.article-wrap{max-width:760px;margin:0 auto;padding:7rem clamp(1rem,5vw,2.5rem) 5rem}
+.article-back{display:inline-flex;align-items:center;gap:.5rem;font-size:.78rem;font-weight:600;color:var(--blue);border:1.5px solid rgba(102,185,211,.3);padding:.45rem 1rem;border-radius:100px;background:rgba(102,185,211,.06);margin-bottom:2.5rem;transition:all .25s}
+.article-back:hover{background:rgba(102,185,211,.15);border-color:var(--blue)}
+.article-tag{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--blue);margin-bottom:.75rem}
+.article-title{font-family:var(--serif);font-size:clamp(2rem,5vw,3rem);font-weight:300;line-height:1.1;color:var(--egg);letter-spacing:-.02em;margin-bottom:1.25rem}
+.article-title em{font-style:italic;color:var(--blue)}
+.article-meta{display:flex;align-items:center;gap:1rem;font-size:.78rem;color:var(--ink-m);margin-bottom:2.5rem;padding-bottom:2rem;border-bottom:1px solid var(--line)}
+.article-meta span{display:flex;align-items:center;gap:.4rem}
+.author-avatar{width:32px;height:32px;border-radius:50%;background:var(--blue);color:var(--night);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.7rem;flex-shrink:0}
+
+/* VIDEO */
+.video-wrap{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:16px;margin:2.5rem 0;box-shadow:0 20px 60px rgba(0,0,0,.6);border:1px solid var(--line)}
+.video-wrap iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+
+/* CONTENT */
+.article-content{font-size:1.05rem;color:rgba(242,236,221,.82);line-height:1.85}
+.article-content h2{font-family:var(--serif);font-size:1.6rem;font-weight:300;color:var(--egg);margin:2.5rem 0 1rem;letter-spacing:-.02em}
+.article-content h2 em{font-style:italic;color:var(--blue)}
+.article-content p{margin-bottom:1.4rem}
+.article-content blockquote{border-left:3px solid var(--blue);padding:.75rem 1.5rem;margin:2rem 0;background:rgba(102,185,211,.06);border-radius:0 12px 12px 0;font-style:italic;color:var(--ink-s);font-size:1.08rem;line-height:1.7}
+.article-content strong{color:var(--egg);font-weight:600}
+
+/* AUTHOR BOX */
+.author-box{display:flex;gap:1.5rem;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.75rem;margin:3.5rem 0}
+.author-box-avatar{width:64px;height:64px;border-radius:50%;background:var(--blue);color:var(--night);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.4rem;font-weight:700;flex-shrink:0}
+.author-box-name{font-family:var(--serif);font-size:1.1rem;font-weight:400;color:var(--egg);margin-bottom:.35rem}
+.author-box-bio{font-size:.85rem;color:var(--ink-s);line-height:1.6}
+
+/* CTA */
+.article-cta{background:linear-gradient(135deg,rgba(102,185,211,.12),rgba(74,157,181,.08));border:1px solid rgba(102,185,211,.25);border-radius:16px;padding:2rem;text-align:center;margin:2.5rem 0}
+.article-cta h3{font-family:var(--serif);font-size:1.4rem;font-weight:300;color:var(--egg);margin-bottom:.75rem}
+.article-cta p{font-size:.9rem;color:var(--ink-s);margin-bottom:1.25rem;line-height:1.6}
+.btn-cta{display:inline-block;background:var(--blue);color:var(--night);padding:.85rem 1.75rem;border-radius:100px;font-weight:700;font-size:.9rem;transition:all .3s}
+.btn-cta:hover{background:var(--blue2);transform:translateY(-2px)}
+
+/* FOOTER MINI */
+.footer-mini{background:var(--night);border-top:1px solid var(--line);padding:2rem clamp(1rem,5vw,2.5rem);text-align:center;font-size:.75rem;color:var(--ink-m)}
+
+/* RESPONSIVE */
+@media(max-width:600px){.nav-links{display:none}.article-title{font-size:1.75rem}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <a href="../index.html" class="nav-brand">
+    <span class="nav-logo">TA</span>
+    <span class="nav-name">Tomás Angulo</span>
+  </a>
+  <nav class="nav-links">
+    <a href="../index.html#servicios" class="nav-link">Servicios</a>
+    <a href="../index.html#libros"    class="nav-link">Libros</a>
+    <a href="../blog.html"            class="nav-link" style="color:var(--blue)">Blog</a>
+    <a href="../index.html#contacto"  class="nav-link nav-cta">Agendar cita</a>
+  </nav>
+</header>
+
+
+<main class="article-wrap">
+  <a href="../blog.html" class="article-back">← Volver al Blog</a>
+
+  <p class="article-tag">Relaciones y Sociedad</p>
+  <h1 class="article-title">Las mujeres de alto valor vs los hombres alfa:<br><em>¿quién tiene la razón?</em></h1>
+
+  <div class="article-meta">
+    <div class="author-avatar">TA</div>
+    <span><strong style="color:var(--egg)">Tomás Angulo</strong></span>
+    <span>· Junio 2026</span>
+    <span>· 7 min de lectura</span>
+  </div>
+
+  <!-- VIDEO DE YOUTUBE -->
+  <div class="video-wrap">
+    <iframe
+      src="https://www.youtube.com/embed/JpxHsOQf7po?rel=0&modestbranding=1"
+      title="Las mujeres de alto valor vs los hombres alfa: ¿quién tiene la razón?"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+
+  <!-- CONTENIDO DEL ARTÍCULO -->
+  <div class="article-content">
+    
+<p>Si pasas aunque sea 10 minutos en TikTok o Instagram, ya habrás encontrado estos dos personajes: la <strong>mujer de alto valor</strong> que no persigue a nadie y establece estándares inquebrantables, y el <strong>hombre alfa</strong> que lidera, no pide permiso y "sabe lo que vale".</p>
+
+<p>Como psicólogo clínico con más de una década escuchando relaciones de pareja, necesito decirte algo con respeto pero con claridad: <strong>ambos conceptos contienen verdades importantes envueltas en peligrosas distorsiones.</strong></p>
+
+<h2>Lo que hay de verdad en cada uno</h2>
+
+<p>Detrás de la "mujer de alto valor" hay un mensaje legítimo y necesario: <strong>el autorespeto no es negociable</strong>. Saber lo que mereces, no tolerar maltratos, invertir en tu desarrollo personal — eso no es arrogancia, es salud psicológica.</p>
+
+<p>Detrás del "hombre alfa" también hay algo rescatable: <strong>la importancia de la iniciativa, la responsabilidad y la presencia</strong>. Un hombre que evade, que no se compromete, que huye del conflicto — eso tampoco construye vínculos sanos.</p>
+
+<blockquote>El problema no es el autorespeto ni la iniciativa. El problema es cuando esas ideas se convierten en armaduras que impiden la vulnerabilidad — y sin vulnerabilidad, no hay amor real posible.</blockquote>
+
+<h2>Lo que hay de peligroso en ambos</h2>
+
+<p>La "mujer de alto valor" llevada al extremo se convierte en una persona <strong>emocionalmente blindada</strong> que confunde frialdad con fortaleza, y que rechaza vínculos reales por miedo a "perder poder".</p>
+
+<p>El "hombre alfa" en su versión tóxica se convierte en alguien que <strong>confunde dominancia con madurez emocional</strong>, que no puede pedir ayuda, que interpreta la ternura como debilidad.</p>
+
+<p>¿El resultado de poner estos dos arquetipos en una relación? Un choque de egos donde nadie quiere ceder primero, nadie quiere mostrarse vulnerable, y ambos terminan solos — cada uno convencido de que el problema era el otro.</p>
+
+<h2>Lo que la psicología dice realmente</h2>
+
+<p>Las relaciones más sólidas que he acompañado en consulta no las construyeron personas "de alto valor" ni "alfas". Las construyeron personas <strong>seguras de sí mismas pero capaces de necesitar al otro</strong>. Personas que podían decir "me duele", "te necesito", "me equivoqué" — sin sentir que perdían algo.</p>
+
+<p>La verdadera fortaleza en el amor no es no necesitar a nadie. Es poder necesitar a alguien sin perder tu identidad en el proceso.</p>
+
+<p>Eso no tiene nombre de tendencia en redes. Pero sí tiene nombre en psicología: se llama <strong>apego seguro</strong>. Y es lo único que realmente funciona a largo plazo.</p>
+        
+  </div>
+
+  <!-- AUTOR -->
+  <div class="author-box">
+    <div class="author-box-avatar">TA</div>
+    <div>
+      <div class="author-box-name">Tomás Angulo</div>
+      <p class="author-box-bio">Psicólogo Clínico con más de 12 años de experiencia en terapia individual, de pareja y familiar. Autor de 18 libros sobre vínculos, amor y bienestar emocional. Lima, Perú.</p>
+    </div>
+  </div>
+
+  <!-- CTA -->
+  <div class="article-cta">
+    <h3>¿Este tema te resonó?</h3>
+    <p>Si quieres explorar esto en un espacio terapéutico seguro, agenda una sesión conmigo. Primera consulta sin compromiso.</p>
+    <a href="../index.html#contacto" class="btn-cta">Agendar mi primera sesión</a>
+  </div>
+</main>
+
+
+<footer class="footer-mini">
+  © 2026 Tomás Angulo · Psicólogo Clínico · Lima, Perú
+</footer>
+
+</body>
+</html>
